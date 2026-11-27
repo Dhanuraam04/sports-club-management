@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Apex Sports Stadium">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071224"/>
+      <stop offset="100%" stop-color="#0f2744"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00e676" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#00b0ff" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="28" fill="url(#bg)"/>
+  <circle cx="620" cy="120" r="180" fill="url(#glow)" opacity="0.5"/>
+  <circle cx="170" cy="390" r="140" fill="#00e676" opacity="0.08"/>
+  <!-- Stadium Pitch Oval -->
+  <ellipse cx="400" cy="330" rx="290" ry="110" fill="#0d2b3e" stroke="#00e676" stroke-width="3" stroke-opacity="0.6"/>
+  <ellipse cx="400" cy="330" rx="210" ry="72" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.25" stroke-dasharray="8 8"/>
+  <line x1="400" y1="220" x2="400" y2="440" stroke="#ffffff" stroke-width="2" stroke-opacity="0.25"/>
+  <circle cx="400" cy="330" r="34" fill="none" stroke="#00e676" stroke-width="2.5"/>
+  <!-- Floodlight Towers -->
+  <g stroke="#94a3b8" stroke-width="4" stroke-linecap="round">
+    <line x1="145" y1="220" x2="170" y2="95"/>
+    <line x1="655" y1="220" x2="630" y2="95"/>
+  </g>
+  <rect x="148" y="75" width="44" height="22" rx="5" fill="#1e3a5f" stroke="#00e676" stroke-width="2"/>
+  <rect x="608" y="75" width="44" height="22" rx="5" fill="#1e3a5f" stroke="#00e676" stroke-width="2"/>
+  <polygon points="170,97 290,260 110,260" fill="#00e676" opacity="0.07"/>
+  <polygon points="630,97 690,260 510,260" fill="#00e676" opacity="0.07"/>
+  <!-- Trophy Emblem -->
+  <g transform="translate(360,125)">
+    <path d="M15 10 H65 V38 C65 55 53 66 40 68 C27 66 15 55 15 38 Z" fill="#00e676"/>
+    <path d="M15 18 H4 C4 35 10 42 18 44" fill="none" stroke="#00e676" stroke-width="4" stroke-linecap="round"/>
+    <path d="M65 18 H76 C76 35 70 42 62 44" fill="none" stroke="#00e676" stroke-width="4" stroke-linecap="round"/>
+    <rect x="34" y="66" width="12" height="18" fill="#00e676"/>
+    <rect x="22" y="84" width="36" height="8" rx="4" fill="#ffffff"/>
+  </g>
+</svg>

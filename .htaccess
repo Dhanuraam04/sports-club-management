@@ -1,0 +1,11 @@
+Options -Indexes
+
+# Block direct HTTP access to sensitive configuration, database dumps, and hidden files
+<FilesMatch "^\.(env|git|htaccess)">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(config|database|includes)/ - [F,L]
+</IfModule>

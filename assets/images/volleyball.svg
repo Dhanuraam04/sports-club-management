@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Volleyball">
+  <defs><linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#08162a"/><stop offset="100%" stop-color="#14365d"/></linearGradient></defs>
+  <rect width="400" height="260" fill="url(#g4)"/>
+  <line x1="30" y1="195" x2="370" y2="195" stroke="#00e676" stroke-width="3" stroke-dasharray="10 6"/>
+  <circle cx="200" cy="125" r="66" fill="#f8fafc" stroke="#00e676" stroke-width="4"/>
+  <path d="M145 92 Q200 120 255 92" fill="none" stroke="#0f213d" stroke-width="4"/>
+  <path d="M138 142 Q200 112 262 142" fill="none" stroke="#0f213d" stroke-width="4"/>
+  <path d="M200 59 Q180 125 200 191" fill="none" stroke="#00e676" stroke-width="4"/>
+</svg>

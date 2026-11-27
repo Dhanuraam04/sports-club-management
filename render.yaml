@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: apex-sports-club
+    runtime: docker
+    plan: free
+    healthCheckPath: /health.php
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: APP_NAME
+        value: Apex Sports Club
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        value: "3306"
+      - key: DB_NAME
+        value: sports_club_db
+      - key: DB_USER
+        sync: false
+      - key: DB_PASS
+        sync: false
+      - key: DB_SSL_CA_PEM
+        sync: false
